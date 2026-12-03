@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Stringify</title>
+    <link rel="stylesheet" href="..\style.css">
+    <link rel="stylesheet" href="stylejsonparse.css">
+</head>
+<body>
+    <header><h1>JSON Stringify</h1></header> <!--cabeçalho, logo, marca-->
+ 
+    <nav> <!--barra de navegação, aonde tem links-->
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../JSON Syntax/pag1.html">JSON Syntax</a></li>
+            <li><a href="../JSON Values/pag2.html">JSON Values</a></li>
+            <li><a href="../JSON Parse/pag3.html">JSON Parse </a></li>
+            <li><a href="../JSON Stringify/pag4.html">JSON Stringify</a></li>
+        </ul>
+    </nav><!--fim da nav-->
+ 
+    <div class="container"><!-- contém o aside e o main-->
+         <main>
+            <h3>JSON Stringify</h3>
+            <h3>O método JSON.stringify()</h3>
+
+            <p>O método JSON.stringify() converte um valor JavaScript em texto JSON .
+
+As variáveis ​​JavaScript devem ser convertidas em texto simples antes de poderem ser usadas:
+<ul>
+<li>Enviado para um servidor via HTTP</li>
+<li>Transmitido entre aplicativos</li>
+<li>Armazenado em um arquivo de texto</li></ul></p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Sintaxe" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #555555 !important;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+
+  <div class="caixa-cinza">
+    <h3>Sintaxe</h3>
+    <div class="bloco-codigo">
+      JSON.stringify(value, replacer, space)
+    </div>
+  </div>
+<br>
+  <style>
+    table {
+      width: 100%;
+      max-width: 750px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Ajusta a largura da primeira coluna igual à imagem */
+    th:first-child, td:first-child {
+      width: 22%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Parameter</th>
+      <th>Description</th>
+    </tr>
+    <tr>
+      <td>value</td>
+      <td>The JavaScript value to convert.</td>
+    </tr>
+    <tr>
+      <td>replacer</td>
+      <td>An optional function or array that selects or transforms values.</td>
+    </tr>
+    <tr>
+      <td>space</td>
+      <td>An optional number or string used to indent the JSON text.</td>
+    </tr>
+  </table>
+
+
+<h3>Convertendo um objeto</h3>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Texto explicativo acima do código */
+    .caixa-cinza p {
+      margin-top: 0;
+      margin-bottom: 16px;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.5;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-azul { color: #0000cd; }
+    .texto-verde { color: #008000; }
+    .texto-roxo { color: #905; }
+    .texto-cinza { color: #708090; }
+  </style>
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <p>Converter um objeto JavaScript em texto JSON.</p>
+    <div class="bloco-codigo">
+<pre><span class="texto-cinza">// Create a JavaScript object</span>
+<span class="texto-azul">const</span> person = {
+  name: <span class="texto-verde">"John"</span>,
+  age: <span class="texto-roxo">30</span>,
+  city: <span class="texto-verde">"New York"</span>
+};
+<span class="texto-cinza">// Convert the object to a JSON text</span>
+<span class="texto-azul">const</span> text = JSON.stringify(person);</pre>
+    </div>
+  </div>
+
+<h3>Convertendo um Array</h3>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Texto explicativo acima do código */
+    .caixa-cinza p {
+      margin-top: 0;
+      margin-bottom: 16px;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.5;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-azul { color: #0000cd; }
+    .texto-verde { color: #008000; }
+    .texto-cinza { color: #708090; }
+  </style>
+
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <p>Converter um array JavaScript em texto JSON.</p>
+    <div class="bloco-codigo">
+<pre><span class="texto-cinza">// Create a JavaScript array</span>
+<span class="texto-azul">const</span> cars = [<span class="texto-verde">"Ford"</span>, <span class="texto-verde">"Volvo"</span>, <span class="texto-verde">"BMW"</span>];
+<span class="texto-cinza">// Convert the array to a JSON text</span>
+<span class="texto-azul">const</span> text = JSON.stringify(cars);</pre>
+    </div>
+  </div>
+
+  <h3>Convertendo outros valores</h3>
+  <p>JSON.stringify() pode converter todos os valores JavaScript que o JSON suporta .</p>
+
+  <style>
+    table {
+      width: 100%;
+      max-width: 750px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Ajusta a largura da primeira coluna igual à imagem */
+    th:first-child, td:first-child {
+      width: 32%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>JavaScript Value</th>
+      <th>JSON Text</th>
+    </tr>
+    <tr>
+      <td>String</td>
+      <td>"John"</td>
+    </tr>
+    <tr>
+      <td>Number</td>
+      <td>42</td>
+    </tr>
+    <tr>
+      <td>Boolean</td>
+      <td>true</td>
+    </tr>
+    <tr>
+      <td>null</td>
+      <td>null</td>
+    </tr>
+    <tr>
+      <td>Object</td>
+      <td>{"name":"John","age":30,"city":"New York"}</td>
+    </tr>
+    <tr>
+      <td>Array</td>
+      <td>["Ford","Volvo","BMW"]</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.5;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-azul { color: #0000cd; }
+    .texto-verde { color: #008000; }
+    .texto-roxo { color: #905; }
+    .texto-cinza { color: #708090; }
+  </style>
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <div class="bloco-codigo">
+<pre>JSON.stringify(<span class="texto-verde">"John"</span>);
+JSON.stringify(<span class="texto-roxo">42</span>);
+JSON.stringify(<span class="texto-azul">false</span>);
+JSON.stringify(Boolean(<span class="texto-roxo">0</span>));
+JSON.stringify(<span class="texto-azul">true</span>);
+JSON.stringify(Boolean(<span class="texto-roxo">1</span>));
+<span class="texto-cinza">// These return "null"</span>
+JSON.stringify(<span class="texto-azul">null</span>);
+JSON.stringify(<span class="texto-azul">NaN</span>);
+JSON.stringify(<span class="texto-azul">Infinity</span>);
+<span class="texto-cinza">// This returns undefined (not JSON text)</span>
+JSON.stringify(<span class="texto-azul">undefined</span>);</pre>
+    </div>
+  </div>
+
+   <p>Saiba mais em <a href="https://www.w3schools.com/js/js_json_stringify.asp">JSON Stringify</a>
+        </main>
+    </div>
+ 
+    <footer>Rodapé (footer)</footer><!--rodapé-->
+   
+</body>
+</html>
+ 
+<!-- FIM DO HTML DO JSON Sringify -->

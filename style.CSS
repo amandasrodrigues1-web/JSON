@@ -1,0 +1,79 @@
+*{
+
+nav li{
+    margin:0; /*reseta os estilos padroes do navegador*/
+    padding:0; /*reseta os estilos padroes do navegador*/
+    box-sizing: border-box;/*siginifica que a larg e altura dos elementos que incluem padding e border, evitando que ultapassem o tamanho*/
+}
+ 
+body{
+    display: flex;/*ocupa o espaco disponivel*/
+    flex-direction:column;/*por padao e linha, ou seja, um do lado do outro. Mudamos para linha coluna, um embaixo do outro*/
+    max-width: 1200px;
+    width:100%;
+    min-height: 100vh;
+    margin:0 auto;
+}
+header {
+    background-color: rgb(143, 140, 134);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    
+    /* Garante a mesma altura nas duas páginas */
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav{
+    background-color:rgb(106, 106, 92);
+    padding: 10px;
+}
+nav ul{
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+justify-content: center;
+}
+nav li{
+    margin:0 20px;/*espaçamento entre os links. Obs: margin CIMAEMBAIXO ESQUERDADIREITA*/
+}
+nav a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: clamp(1rem, 4vw, 1.8rem);
+}
+.container{
+    display: flex;
+    flex:1;
+   
+}
+aside{
+    flex:1; /*ocupa 1 parte*/
+    background-color: rgb(255, 255, 255);
+    color: rgb(180, 186, 191);
+    padding: 20px;
+}
+main{
+    background-color: rgb(249, 249, 249);
+    color: black;
+    flex:7; /*ocupa 5 partes*/
+    padding: 20px;
+  font-size: clamp(1.3rem, 4vw, 1.6rem);
+}
+footer{
+    background-color: rgb(123, 123, 123);
+    color: rgb(255, 255, 255);
+    text-align:center;
+    padding: 10px;
+    font-size: clamp(o,7rem, 2vw, 1rem)
+}
+}
+/*Lateral na direita somente nas biografias*/
+.bio{
+    flex-direction: row-reverse;
+}

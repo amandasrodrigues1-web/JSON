@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Syntax</title>
+    <link rel="stylesheet" href="..\style.css">
+    <link rel="stylesheet" href="stylejsonsyntax.css">
+</head>
+<body>
+    <header><h1>JSON Syntax</h1></header> <!--cabeçalho, logo, marca-->
+ 
+    <nav> <!--barra de navegação, aonde tem links-->
+        <ul>
+            <li><a href="..\index.html">Home</a></li>
+            <li><a href="..\JSON Syntax/pag1.html">JSON Syntax</a></li>
+            <li><a href="..\JSON Values/pag2.html">JSON Values</a></li>
+            <li><a href="..\JSON Parse/pag3.html">JSON Parse </a></li>
+            <li><a href="..\JSON Stringify/pag4.html">JSON Stringify</a></li>
+        </ul>
+    </nav><!--fim da nav-->
+ 
+    <div class="container"><!-- contém o aside e o main-->
+         <main>
+            <h3>JSON Syntax</h3>
+           
+ 
+            <p>O JSON possui uma sintaxe muito simples para representar dados estruturados.
+
+Um documento JSON consiste em um valor JSON.<br>
+<br>O valor pode ser:
+<ul>
+<li>Um Objeto</li>
+<li>Um Array</li>
+<li>Uma string</li>
+<li>Um Number</li>
+<li>Um boolean</li>
+<li>ou null</li>
+</ul>
+</p>
+
+ <h3>JSON Object Literals</h3>
+
+ <p>Esta é uma string JSON:</p>
+
+  <style>
+    /* Caixa externa cinza */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Consolas, "Courier New", monospace;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #555555 !important;
+      padding: 12px 16px;
+      color: #008000; /* Cor verde do texto */
+      font-size: 16px;
+    }
+  </style>
+  <div class="caixa-cinza">
+    <div class="bloco-codigo">
+      '{"name":"John", "age":30, "car":null}'
+    </div>
+  </div>
+
+ <p>Dentro da string JSON existe um objeto literal JSON:</p>
+  <style>
+    /* Caixa externa cinza */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Consolas, "Courier New", monospace;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      color: #008000; /* Cor verde do texto */
+      font-size: 16px;
+    }
+  </style>
+  <div class="caixa-cinza">
+    <div class="bloco-codigo">
+      {"name":"John", "age":30, "car":null}
+    </div>
+  </div>
+
+ <p>Um objeto JSON é escrito entre chaves { } . <br>
+Um objeto contém zero ou mais propriedades .<br>
+As propriedades são apresentadas em pares chave/valor separados por vírgulas .<br>
+Os nomes das chaves são sequências de caracteres delimitadas por aspas duplas .<br>
+As chaves e os valores são separados por dois pontos .</p>
+<img src="jsonsyntsx.jpg">
+
+<p>Os valores devem ser de um tipo de dados JSON válido. O JSON suporta seis tipos de valores:</p>
+
+  <style>
+    table {
+      width: 100%;
+      max-width: 600px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #f1f1f1;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Value</th>
+      <th>Example</th>
+    </tr>
+    <tr>
+      <td>String</td>
+      <td>"John"</td>
+    </tr>
+    <tr>
+      <td>Number</td>
+      <td>42</td>
+    </tr>
+    <tr>
+      <td>Boolean</td>
+      <td>true</td>
+    </tr>
+    <tr>
+      <td>Null</td>
+      <td>null</td>
+    </tr>
+    <tr>
+      <td>Object</td>
+      <td>{"name" : "John"}</td>
+    </tr>
+    <tr>
+      <td>Array</td>
+      <td>[1, 2, 3]</td>
+    </tr>
+  </table>
+
+
+<h3>JSON Array Literals</h3>
+
+<p>Esta é uma string JSON:</p>
+
+
+  <style>
+    /* Caixa externa cinza */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Consolas, "Courier New", monospace;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      color: #008000; /* Cor verde do texto */
+      font-size: 16px;
+    }
+  </style>
+  <div class="caixa-cinza">
+    <div class="bloco-codigo">
+      '["Ford", "BMW", "Fiat"]'
+    </div>
+  </div>
+
+  <p>Dentro da string JSON existe um literal de array JSON:</p>
+
+
+  <style>
+    /* Um único quadrado cinza para tudo */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+
+    /* Blocos brancos internos com a borda verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 16px; /* Espaço entre um bloco branco e outro */
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Ajusta a tag <pre> para não criar margens indesejadas */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos (opcional, igual à imagem) */
+    .texto-verde { color: #008000; }
+    .texto-roxo { color: #905; }
+  </style>
+  <div class="caixa-cinza">
+    
+    <div class="bloco-codigo">
+      [<span class="texto-verde">"Ford"</span>, <span class="texto-verde">"BMW"</span>, <span class="texto-verde">"Fiat"</span>]
+    </div>
+    <div class="bloco-codigo">
+<pre>[
+  <span class="texto-verde">"Apple"</span>,
+  <span class="texto-verde">"Banana"</span>,
+  <span class="texto-verde">"Orange"</span>
+]</pre>
+    </div>
+    <div class="bloco-codigo">
+      [<span class="texto-roxo">1</span>, <span class="texto-roxo">2</span>, <span class="texto-roxo">3</span>, <span class="texto-roxo">4</span> ,<span class="texto-roxo">5</span>]
+    </div>
+  </div>
+
+<p>Um array JSON é escrito entre colchetes [ ] .<br>
+Um array contém zero ou mais valores .<br>
+Os valores são separados por vírgulas .</p>
+<img src="json_array.jpg">
+
+<p>Os valores podem ser de qualquer um dos seis tipos de dados JSON.</p>
+
+<h3>JSON não permite</h3>
+
+<p>O JSON possui uma sintaxe pequena e rigorosa.<br><br>
+Os seguintes recursos do JavaScript não são JSON válido:</p>
+
+  <style>
+    table {
+      width: 100%;
+      max-width: 700px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Deixa a primeira coluna mais larga, igual à foto */
+    th:first-child, td:first-child {
+      width: 65%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Feature</th>
+      <th>JSON</th>
+      <th>JS</th>
+    </tr>
+    <tr>
+      <td>Unquoted property names</td>
+      <td>No</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Single quoted strings</td>
+      <td>No</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Trailing commas</td>
+      <td>No</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Comments</td>
+      <td>No</td>
+      <td>Yes</td>
+    </tr>
+  </table>
+
+<h3>Nomes de propriedades JSON</h3>
+
+<p>Todos os nomes de propriedades devem ser strings.<br><br>
+Os nomes dos imóveis devem estar entre aspas duplas.</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Títulos "Válido:" e "Inválido:" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Blocos brancos internos com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px; /* Espaço antes do próximo título */
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cor verde para as strings entre aspas */
+    .texto-verde {
+      color: #008000;
+    }
+  </style>
+  <div class="caixa-cinza">  
+    <h3>Válido:</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"name"</span>: <span class="texto-verde">"John"</span>
+}</pre>
+    </div>
+    <h3>Inválido:</h3>
+    <div class="bloco-codigo">
+<pre>{
+  name: <span class="texto-verde">"John"</span>
+}</pre>
+    </div>
+  </div>
+
+<h3>Strings JSON</h3>
+
+<p>As strings JSON devem usar aspas duplas.</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Títulos "Válido:" e "Inválido:" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Blocos brancos internos com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cor verde para as strings entre aspas */
+    .texto-verde {
+      color: #008000;
+    }
+  </style>
+  <div class="caixa-cinza">
+    <h3>Válido:</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"city"</span>: <span class="texto-verde">"London"</span>
+}</pre>
+    </div>
+    <h3>Inválido:</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"city"</span>: <span class="texto-verde">'London'</span>
+}</pre>
+    </div>
+  </div>
+
+<h3>Espaço em branco</h3>
+
+<p>Espaços em branco são ignorados fora das strings.<br><br>
+Você pode usar espaços, tabulações e quebras de linha para facilitar a leitura do JSON.</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Títulos "Exemplo" e "JSON equivalente" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Blocos brancos internos com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-verde { color: #008000; }
+    .texto-roxo { color: #905; }
+  </style>
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <div class="bloco-codigo">
+      {<span class="texto-verde">"name"</span>:<span class="texto-verde">"John"</span>, <span class="texto-verde">"age"</span>:<span class="texto-roxo">30</span>}
+    </div>
+    <h3>JSON equivalente</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"name"</span>: <span class="texto-verde">"John"</span>,
+  <span class="texto-verde">"age"</span>: <span class="texto-roxo">30</span>
+}</pre>
+    </div>
+  </div>
+
+<h3>Vírgulas à direita</h3>
+
+<p>O JSON não permite vírgula após a última propriedade ou valor de array.</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Títulos "Errado:" e "Correto:" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Blocos brancos internos com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-verde { color: #008000; }
+    .texto-roxo { color: #905; }
+  </style>
+  <div class="caixa-cinza"> 
+    <h3>Errado:</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"name"</span>: <span class="texto-verde">"John"</span>,
+  <span class="texto-verde">"age"</span>: <span class="texto-roxo">30</span>,
+}</pre>
+    </div>
+    <h3>Correto:</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"name"</span>: <span class="texto-verde">"John"</span>,
+  <span class="texto-verde">"age"</span>: <span class="texto-roxo">30</span>
+}</pre>
+    </div>
+  </div>
+
+  <h3>Não são permitidos comentários.</h3>
+
+  <p>O JSON não suporta comentários.</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Errado" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-verde { color: #008000; }
+    .texto-cinza { color: #708090; }
+  </style>
+  <div class="caixa-cinza"> 
+    <h3>Errado</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-cinza">// Customer name</span>
+  <span class="texto-verde">"name"</span>: <span class="texto-verde">"John"</span>
+}</pre>
+    </div>
+  </div>
+
+ <p>Saiba mais em <a href="https://www.w3schools.com/js/js_json_syntax.asp">JSON Syntax</a>
+        </main>
+    </div>
+ 
+    <footer>Rodapé (footer)</footer><!--rodapé-->
+   
+</body>
+</html>
+ 
+<!-- FIM DO HTML DO JSON Syntax -->

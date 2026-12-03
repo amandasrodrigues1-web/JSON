@@ -1,0 +1,12 @@
+header {
+    background: rgb(143, 140, 134) !important;
+    color: rgb(255, 255, 255) !important;
+
+}
+footer{
+    background-color: rgb(123, 123, 123) !important;
+}
+main{
+    background-color:  rgb(249, 249, 249);
+    font-size: large;
+}

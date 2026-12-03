@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Values</title>
+    <link rel="stylesheet" href="..\style.css">
+    <link rel="stylesheet" href="stylejsonvalues.css">
+</head>
+<body>
+    <header><h1>JSON Values</h1></header> <!--cabeçalho, logo, marca-->
+ 
+    <nav> <!--barra de navegação, aonde tem links-->
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../JSON Syntax/pag1.html">JSON Syntax</a></li>
+            <li><a href="../JSON Values/pag2.html">JSON Values</a></li>
+            <li><a href="../JSON Parse/pag3.html">JSON Parse </a></li>
+            <li><a href="../JSON Stringify/pag4.html">JSON Stringify</a></li>
+        </ul>
+    </nav><!--fim da nav-->
+ 
+    <div class="container"><!-- contém o aside e o main-->
+         <main>
+            <h3>JSON Values</h3>
+            <h3>Tipos de value JSON</h3>
+            <p>Em JSON, os valores devem ser de um dos seguintes tipos de dados:</p>
+
+  <style>
+    table {
+      width: 100%;
+      max-width: 700px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Deixa a primeira coluna com largura proporcional à imagem */
+    th:first-child, td:first-child {
+      width: 38%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Type</th>
+      <th>Example</th>
+    </tr>
+    <tr>
+      <td>String</td>
+      <td>"John"</td>
+    </tr>
+    <tr>
+      <td>Number</td>
+      <td>30</td>
+    </tr>
+    <tr>
+      <td>Object</td>
+      <td>{"name":"John"}</td>
+    </tr>
+    <tr>
+      <td>Array</td>
+      <td>["red","green"]</td>
+    </tr>
+    <tr>
+      <td>Boolean</td>
+      <td>true</td>
+    </tr>
+    <tr>
+      <td>Null</td>
+      <td>null</td>
+    </tr>
+  </table>
+  <br>
+
+  <img src="img_json_value.jpg">
+
+  <h3>Objetos JSON</h3>
+  <p>Um objeto JSON é delimitado por chaves { } .<br>
+Um objeto JSON contém zero ou mais propriedades .</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #555555 !important;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-verde { color: #008000; }
+    .texto-roxo { color: #905; }
+  </style>
+  <div class="caixa-cinza"> 
+    <h3>Exemplo</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"name"</span>: <span class="texto-verde">"John"</span>,
+  <span class="texto-verde">"age"</span>: <span class="texto-roxo">30</span>,
+  <span class="texto-verde">"city"</span>: <span class="texto-verde">"New York"</span>
+}</pre>
+    </div>
+  </div>
+
+<p>As propriedades são representadas por pares nome/valor .<br>
+Os nomes devem ser sequências de caracteres entre aspas duplas.<br>
+<br>
+Os valores podem ser qualquer valor JSON válido :</p>
+
+  <style>
+    table {
+      width: 100%;
+      max-width: 750px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Deixa a primeira coluna mais estreita, igual à foto */
+    th:first-child, td:first-child {
+      width: 22%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Digite</th>
+      <th>Descrição</th>
+    </tr>
+    <tr>
+      <td>String</td>
+      <td>Uma sequência de caracteres entre aspas duplas</td>
+    </tr>
+    <tr>
+      <td>Número</td>
+      <td>Um número inteiro ou de ponto flutuante</td>
+    </tr>
+    <tr>
+      <td>Booleano</td>
+      <td>Os valores literais verdadeiro ou falso</td>
+    </tr>
+    <tr>
+      <td>Nulo</td>
+      <td>O valor literal nulo indica a ausência de um valor.</td>
+    </tr>
+    <tr>
+      <td>Matriz</td>
+      <td>Uma lista de valores entre colchetes</td>
+    </tr>
+    <tr>
+      <td>Objeto</td>
+      <td>Uma coleção de pares chave/valor delimitados por chaves.</td>
+    </tr>
+  </table>
+
+<p>Os valores das propriedades podem ser objetos.</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-verde { color: #008000; }
+    .texto-roxo { color: #905; }
+  </style>
+</head>
+<body>
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"employee"</span>:{<span class="texto-verde">"name"</span>:<span class="texto-verde">"John"</span>, <span class="texto-verde">"age"</span>:<span class="texto-roxo">30</span>, <span class="texto-verde">"city"</span>:<span class="texto-verde">"New York"</span>}
+}</pre>
+    </div>
+  </div>
+
+<p>Os valores das propriedades podem ser matrizes:</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cor verde para as strings entre aspas */
+    .texto-verde {
+      color: #008000;
+    }
+  </style>
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"employees"</span>:[<span class="texto-verde">"John"</span>, <span class="texto-verde">"Anna"</span>, <span class="texto-verde">"Peter"</span>]
+}</pre>
+    </div>
+  </div>
+<h3>JSON Arrays</h3>
+
+<p>Um array JSON é delimitado por colchetes [ ] .<br>
+Um array contém uma lista ordenada de valores .</p>
+<br>
+<p>Os valores da matriz podem ser qualquer valor JSON válido .</p>
+
+  <style>
+    table {
+      width: 100%;
+      max-width: 750px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Deixa a primeira coluna mais estreita, igual à foto */
+    th:first-child, td:first-child {
+      width: 22%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Digite</th>
+      <th>Descrição</th>
+    </tr>
+    <tr>
+      <td>String</td>
+      <td>Uma sequência de caracteres entre aspas duplas</td>
+    </tr>
+    <tr>
+      <td>Número</td>
+      <td>Um número inteiro ou de ponto flutuante</td>
+    </tr>
+    <tr>
+      <td>Booleano</td>
+      <td>Os valores literais verdadeiro ou falso</td>
+    </tr>
+    <tr>
+      <td>Nulo</td>
+      <td>O valor literal nulo indica a ausência de um valor.</td>
+    </tr>
+    <tr>
+      <td>Matriz</td>
+      <td>Uma lista de valores entre colchetes</td>
+    </tr>
+    <tr>
+      <td>Objeto</td>
+      <td>Uma coleção de pares chave/valor delimitados por chaves.</td>
+    </tr>
+  </table>
+
+  <h3>Value Aninhados</h3>
+  <p>Objetos e arrays podem conter outros objetos e arrays</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.4;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-verde { color: #008000; }
+    .texto-roxo { color: #905; }
+  </style>
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"name"</span>: <span class="texto-verde">"John"</span>,
+  <span class="texto-verde">"age"</span>: <span class="texto-roxo">30</span>,
+  <span class="texto-verde">"address"</span>: {
+    <span class="texto-verde">"city"</span>: <span class="texto-verde">"New York"</span>,
+    <span class="texto-verde">"country"</span>: <span class="texto-verde">"USA"</span>
+  },
+  <span class="texto-verde">"hobbies"</span>: [
+    <span class="texto-verde">"Reading"</span>,
+    <span class="texto-verde">"Cycling"</span>,
+    <span class="texto-verde">"Photography"</span>
+  ]
+}</pre>
+    </div>
+  </div>
+
+<p>Objetos e matrizes aninhados possibilitam a representação de estruturas de dados complexas.</p>
+
+<h3>JSON String values </h3>
+<p>Um valor de string JSON é uma sequência de zero ou mais caracteres Unicode delimitada por aspas duplas.</p>
+
+<h3>JSON Number Values</h3>
+<p>Os valores numéricos em JSON podem ser números inteiros ou de ponto flutuante.</p>
+<p>O JSON não faz distinção entre diferentes tipos numéricos. Ele trata números inteiros e decimais de ponto flutuante sob uma única categoria, "número".</p>
+<p>Os números JSON exigem precisão estrutural absoluta.</p>
+<p>Muitos formatos permitidos em linguagens de programação padrão irão quebrar um analisador JSON:</p>
+
+  <style>
+    table {
+      width: 100%;
+      max-width: 750px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Ajusta a largura da primeira coluna igual à imagem */
+    th:first-child, td:first-child {
+      width: 32%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Erro</th>
+      <th>Descrição</th>
+    </tr>
+    <tr>
+      <td>Sem aspas</td>
+      <td>"42" transforma o valor em uma string JSON.</td>
+    </tr>
+    <tr>
+      <td>Sem zeros à esquerda</td>
+      <td>Os números inteiros não podem ser preenchidos com zeros (05).</td>
+    </tr>
+    <tr>
+      <td>Sem sinais de mais no início</td>
+      <td>Os números não podem começar com um sinal de mais (+42).</td>
+    </tr>
+    <tr>
+      <td>Sem constantes numéricas</td>
+      <td>NaN, infinito e -infinito são inválidos.</td>
+    </tr>
+    <tr>
+      <td>Nenhum não decimal</td>
+      <td>Os formatos hexadecimal e octal são inválidos (0x7A).</td>
+    </tr>
+  </table>
+
+<h3>JSON Boolean Values</h3>
+<p>O JSON suporta valores booleanos true e false.</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.4;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-verde { color: #008000; }
+    .texto-azul { color: #0000cd; }
+  </style>
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"member"</span>: <span class="texto-azul">true</span>,
+  <span class="texto-verde">"student"</span>: <span class="texto-azul">false</span>
+}</pre>
+    </div>
+  </div>
+<br>
+  <style>
+    table {
+      width: 100%;
+      max-width: 750px;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      border: 1px solid #dddddd;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+    }
+    /* Ajusta a largura da primeira coluna igual à imagem */
+    th:first-child, td:first-child {
+      width: 24%;
+    }
+    /* Cor de fundo cinza nas linhas ímpares (incluindo o cabeçalho) */
+    tr:nth-child(odd) {
+      background-color: #EAEAEA;
+    }
+    /* Cor de fundo branca nas linhas pares */
+    tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+  </style>
+  <table>
+    <tr>
+      <th>Regra</th>
+      <th>Descrição</th>
+    </tr>
+    <tr>
+      <td>Sem citação</td>
+      <td>"true" transforma o valor em uma string JSON.</td>
+    </tr>
+    <tr>
+      <td>Minúsculas</td>
+      <td>Variações como VERDADEIRO, FALSO, Verdadeiro ou Falso são inválidas.</td>
+    </tr>
+    <tr>
+      <td>Sem números</td>
+      <td>O JSON não aceita números como 1 ou 0 como substitutos booleanos.</td>
+    </tr>
+  </table>
+
+
+<h3>JSON Null</h3>
+<p>O valor null representa um valor vazio.</p>
+
+  <style>
+    /* Caixa externa cinza única */
+    .caixa-cinza {
+      background-color: #E7E9EB;
+      padding: 20px;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+    }
+    /* Título "Exemplo" */
+    .caixa-cinza h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-weight: normal;
+      font-size: 22px;
+      color: #000000;
+    }
+    /* Bloco branco interno com a barra verde */
+    .bloco-codigo {
+      background-color: #ffffff;
+      border-left: 4px solid #04AA6D;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.4;
+    }
+    /* Remove o espaço extra abaixo do último bloco */
+    .bloco-codigo:last-child {
+      margin-bottom: 0;
+    }
+    /* Mantém a formatação de linhas e espaços sem margens extras */
+    pre {
+      margin: 0;
+      font-family: inherit;
+    }
+    /* Cores dos textos */
+    .texto-verde { color: #008000; }
+    .texto-azul { color: #0000cd; }
+  </style>
+  <div class="caixa-cinza">
+    <h3>Exemplo</h3>
+    <div class="bloco-codigo">
+<pre>{
+  <span class="texto-verde">"middleName"</span>: <span class="texto-azul">null</span>
+}</pre>
+    </div>
+  </div>
+
+  <p>Saiba mais em <a href="https://www.w3schools.com/js/js_json_datatypes.asp">JSON Values</a>
+        </main>
+    </div>
+ 
+    <footer>Rodapé (footer)</footer><!--rodapé-->
+   
+</body>
+</html>
+ 
+<!-- FIM DO HTML DO JSON Values -->
+
+
+
+
